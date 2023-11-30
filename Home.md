@@ -1,3 +1,7 @@
+> 2.1.1 (2023-11-30)
+* 解决页面异常杀死时，回到应用，页面恢复时，导致的崩溃问题修复[issue #5](https://github.com/lihangleo2/ViewPager2Demo/issues/5)
+<br>
+
 > 2.1.0 (2023-11-15)
 * 增加指示器，圆形指示器：CircleIndicator；线性指示器：LineIndicator
 * 增添泛型的使用（避免数据类型强转，使用丝滑）
