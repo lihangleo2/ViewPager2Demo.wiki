@@ -1,3 +1,9 @@
+> 2.1.2 (2023-12-13)
+* 解决缓存失效问题
+* 解决修改数据源后，fragment会被重建bug
+* SmartFragmentTypeExEntity由接口修改为抽象类，更好解决上述问题。旧版本更新到最新版本的小伙伴，不用担心，转换十分丝滑。
+<br>
+
 > 2.1.1 (2023-11-30)
 * 解决页面异常杀死时，回到应用，页面恢复时，导致的崩溃问题修复[issue #5](https://github.com/lihangleo2/ViewPager2Demo/issues/5)
 <br>
